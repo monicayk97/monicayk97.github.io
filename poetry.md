@@ -9,7 +9,9 @@ layout: page
 
 # Published:
 
-"ode to bastardizing english," *[Foglifter Journal Volume 11 Issue 2 (2026)](https://www.foglifterjournal.com/shop/11-2)*
+["Golden Shovel: Places,"](https://www.queerpoems.com/p/golden-shovel-places-by-monica-kim) *Queer Poem-A-Day (2026)*
+
+"ode to bastardizing english," [*Foglifter Journal Volume 11 Issue 2 (2026)*](https://www.foglifterjournal.com/shop/11-2)
 
 "[email i received / sent : middle school](https://www.cobra-milk.com/05-monica-kim.html)" *Cobra Milk Issue 05 (2026)*
 
@@ -19,17 +21,17 @@ layout: page
 
 "rubber," *Indiana Review Issue 47.1 (Summer 2025)*
 
-"praise & sorrow ekphrastic," *Shō Poetry Journal* Issue 5 (July 2024)
+"praise &amp; sorrow ekphrastic," *Shō Poetry Journal* Issue 5 (July 2024)
 
 ["Metamorphosis," "Email I Never Sent," and "Triptych: Multiverse,"](https://themarbledsigh.com/2023/09/14/monica-kim-metamorphosis-more/) The Marbled Sigh Issue 1 (2023)
 
-"[Dreaming in Kpop Y/N](https://gulfcoastmag.org/online/karaoke/dreaming-in-kpop-y/n/)" and "[Left & Right](https://gulfcoastmag.org/online/karaoke/left-and-right/)," Gulf Coast Journal Online Exclusive: Karaoke (2023)
+"[Dreaming in Kpop Y/N](https://gulfcoastmag.org/online/karaoke/dreaming-in-kpop-y/n/)" and "[Left &amp; Right](https://gulfcoastmag.org/online/karaoke/left-and-right/)," Gulf Coast Journal Online Exclusive: Karaoke (2023)
 
 "[Here](https://theindianapolisreview.com/here/)" and "[Rituals](https://theindianapolisreview.com/rituals/)," The Indianapolis Review Issue 25 (2023)
 
 "[이 (e)](https://www.lumina-journal.com/0-e)," Lumina Journal Vol. 19 (2023)
 
-"[reasons to log on & off](https://vocivia.com/3d-flip-book/issue-3-cyberscript)," Vocivia Magazine Issue 3: CYBERSCRIPT (2023)
+"[reasons to log on &amp; off](https://vocivia.com/3d-flip-book/issue-3-cyberscript)," Vocivia Magazine Issue 3: CYBERSCRIPT (2023)
 
 "[run : pipe](https://www.anthropocenepoetry.org/post/run-pipebymonicakim)," Anthropocene (2022)
 
